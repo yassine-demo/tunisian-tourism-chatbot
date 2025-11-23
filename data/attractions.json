@@ -1,0 +1,243 @@
+{
+  "beach": {
+    "summer": {
+      "low": [
+        "Hammamet Centre public beach - free, street food paradise",
+        "Yasmine Hammamet public section - free entry, lively",
+        "Sousse Boujaafar beach - central & packed with locals",
+        "Monastir Ribat beach - calm water, cheap sunbeds",
+        "Kelibia beach & fort - wild & crystal clear",
+        "Bizerte Corniche - free, great for sunset",
+        "Raf Raf beach - pink sand, very local",
+        "Sidi Ali Mekki - hidden gem near Ghar El Melh",
+        "La Marsa public beach - close to Tunis, free",
+        "Nabeul beach - long sandy strip, budget cafes",
+        "Korba beach - untouched, bring your own food",
+        "Soliman plage - quiet family beach",
+        "Hergla beach - white rocks, calm water",
+        "Chott Mariem beach - near Sousse port"
+      ],
+      "medium": [
+        "Hammamet Sud hotels zone (Mediterranea, Dar Khayam)",
+        "Port El Kantaoui beach clubs (day pass ~50 TND)",
+        "Djerba Zone Touristique - mid-range all-inclusives",
+        "Mahdia Zone Touristique - calm & clean",
+        "Sousse 3-4 star beachfront (Marhaba, Royal Jinene)",
+        "Tabarka coral beach resorts (moderate season)",
+        "Hammamet Yasmine marina hotels",
+        "Nabeul Royal Lido or Kheops",
+        "Monastir 4-star beach resorts",
+        "Bizerte Bizerta Resort or Andalucia",
+        "Gammarth mid-luxury (Regency, Phebus)",
+        "Djerba mid-season deals (Cedriana, Djerba Plaza)"
+      ],
+      "high": [
+        "The Residence Tunis (Gammarth) - ultra luxury",
+        "Hasdrubal Thalassa Hammamet - private beach",
+        "La Badira Hammamet - adults-only 5★",
+        "Radisson Blu Palace Djerba",
+        "Movenpick Resort & Marine Spa Sousse",
+        "Iberostar Selection Kantaoui Bay",
+        "Four Seasons Tunis (opening 2025)",
+        "Dar El Jeld Hotel & Spa (Tunis)",
+        "Anantara Tozeur Resort (for beach + desert combo)"
+      ]
+    },
+    "winter": {
+      "low": [
+        "Sousse port walk", "Monastir corniche", "Mahdia fishermen beach",
+        "Bizerte old port", "Tabarka rocky coast", "Hammamet old town beach walk"
+      ],
+      "medium": [
+        "Gammarth winter sun hotels", "Hammamet thalasso packages",
+        "Djerba off-season deals", "Sousse spa hotels"
+      ],
+      "high": [
+        "The Residence Gammarth winter escape",
+        "Hasdrubal Prestige Thalassa & Spa",
+        "La Badira winter wellness retreat"
+      ]
+    }
+  },
+
+  "history": {
+    "spring": {
+      "low": [
+        "Carthage ruins & Antonine Baths (12 TND)",
+        "El Jem Colosseum (12 TND)",
+        "Sidi Bou Said village walk (free)",
+        "Dougga UNESCO site (10 TND)",
+        "Bulla Regia underground villas",
+        "Sbeitla Roman temples",
+        "Utica ancient city",
+        "Thuburbo Majus ruins",
+        "Oudna archaeological site",
+        "Haïdra Roman-Byzantine site",
+        "Chemtou ancient marble quarry",
+        "Maktar ancient Numidian city"
+      ],
+      "medium": [
+        "Carthage + Sidi Bou Said guided tour",
+        "El Jem + Monastir full day",
+        "Dougga + Testour Andalusian village",
+        "Kairouan + El Jem combo",
+        "Bardo Museum + Medina of Tunis",
+        "Sousse Ribat & Archaeological Museum"
+      ],
+      "high": [
+        "Private archaeologist tour of Carthage",
+        "Helicopter tour over Dougga & El Jem",
+        "Bardo Museum private visit",
+        "Luxury train Le Lézard Rouge + Metlaoui gorges"
+      ]
+    },
+    "fall": {
+      "low": [
+        "Medina of Tunis (UNESCO)", "Kairouan Great Mosque", "Sousse Medina & Ribat",
+        "Sfax Medina", "Mahdia old town", "Tozeur Medina", "Nabeul old town"
+      ],
+      "medium": [
+        "Kairouan 4 mosques tour", "Testour + Medjez El Bab",
+        "Zaghouan Temple of Waters", "Thuburbo Majus + Oudna"
+      ],
+      "high": [
+        "Private Medina of Tunis with historian",
+        "Kairouan Sufi heritage experience"
+      ]
+    }
+  },
+
+  "adventure": {
+    "summer": {
+      "low": [
+        "Tozeur - camel ride in palm groves",
+        "Douz - gateway to Sahara",
+        "Matmata troglodyte houses (Star Wars)",
+        "Tamerza, Chebika, Midès mountain oases",
+        "Chott el Jerid salt lake",
+        "Ong Jmel - Star Wars canyon & sets",
+        "Tataouine ksour (Ksour trail)",
+        "Chenini & Douiret Berber villages",
+        "Ksar Haddada (Star Wars hotel)",
+        "Ksar Ouled Soltane"
+      ],
+      "medium": [
+        "Quad biking in Douz dunes",
+        "4x4 desert safari from Tozeur",
+        "Star Wars locations full-day tour",
+        "Ksar Ghilane oasis day trip",
+        "Djebel Dahar mountain exploration"
+      ],
+      "high": [
+        "Ksar Ghilane luxury desert camp + hot spring",
+        "Private 4x4 Sahara expedition with Berber dinner",
+        "Overnight in luxury desert camp (panoramic dome tents)",
+        "Hot air balloon over Tozeur (seasonal)"
+      ]
+    },
+    "winter": {
+      "low": [
+        "Ichkeul National Park (UNESCO)", "Ain Draham forest trails",
+        "Jugurtha Tableland (giant mesa)", "Cap Angela - northernmost point of Africa",
+        "Zaghouan mountain hikes", "Seliana off-road"
+      ],
+      "medium": [
+        "Tabarka diving (coral reef)", "Bizerte coastal trek",
+        "Beja to Nefza mountain route"
+      ],
+      "high": [
+        "Private Atlas Mountains winter trek",
+        "Tabarka scuba diving with instructor"
+      ]
+    }
+  },
+
+  "culture": {
+    "any": {
+      "low": [
+        "Sidi Bou Said - blue & white village",
+        "Medina of Tunis souks", "Djerba Houmt Souk market",
+        "Nabeul Friday pottery market", "Sfax traditional medina",
+        "Tataouine weekly Berber market", "Guellala pottery village (Djerba)",
+        "Takrouna Berber village", "Metlaoui mining town",
+        "El Fahs traditional village", "Raf Raf local life"
+      ],
+      "medium": [
+        "Djerba Jewish heritage (Ghriba synagogue)",
+        "Testour Andalusian-Moorish village",
+        "Hammamet International Festival (July-Aug)",
+        "Carthage International Festival (summer)",
+        "Kairouan cultural days"
+      ],
+      "high": [
+        "Private Tunisian cooking class in a dar",
+        "Sufi music & dance evening (Kairouan or Tunis)",
+        "Traditional wedding experience (Djerba)"
+      ]
+    }
+  },
+
+  "food": {
+    "any": {
+      "low": [
+        "Lablabi at Souk El Attarine (Tunis)", "Brik & ojja in any local gargotte",
+        "Makroudh & bambalouni in Kairouan", "Fresh fish grill in Sousse port",
+        "Couscous Friday at local families", "Chakchouka breakfast everywhere"
+      ],
+      "medium": [
+        "Dar El Jeld (Tunis)", "Fondouk El Attarine (Sousse)",
+        "Mahdia seafood restaurants", "Djerba lobster season (May-June)",
+        "Le Barberousse (Sidi Bou Said)", "Au Bon Vieux Temps (La Marsa)"
+      ],
+      "high": [
+        "Dar Zarrouk (Sidi Bou Said) - sea view fine dining",
+        "La Villa Bleue (Sidi Bou Said)", "Le Baroque (Tunis)",
+        "La Closerie (Tunis)", "L’Olivier (Gammarth)"
+      ]
+    }
+  },
+
+  "wellness": {
+    "any": {
+      "low": [
+        "Traditional hammam in Tunis Medina (10-20 TND)",
+        "Korbous natural thermal springs (free)",
+        "Hammamet public hammam"
+      ],
+      "medium": [
+        "Thalassotherapy day pass (Hammamet/Sousse ~120 TND)",
+        "Spa Cérémonie in many 4-star hotels"
+      ],
+      "high": [
+        "Hasdrubal Thalassa & Spa (Hammamet, Port Kantaoui, Djerba)",
+        "The Residence Spa (Gammarth)",
+        "Royal Elyssa Thalasso (Sousse)"
+      ]
+    }
+  },
+
+  "islands": {
+    "any": {
+      "low": ["Djerba local beaches", "Kerkennah islands by ferry (cheap)"],
+      "medium": ["Djerba mid-range resorts", "Kerkennah eco-lodges"],
+      "high": ["Djerba 5-star resorts", "Private yacht to Kerkennah"]
+    }
+  },
+
+  "nature": {
+    "any": {
+      "low": [
+        "Ain Drahem forests", "Cap Bon coastal roads", "Zaghouan mountain",
+        "Ichkeul lake", "Oued Zen olive groves", "Kuriat islands (turtle watching)"
+      ],
+      "medium": [
+        "Jeep safari in Cap Bon", "Birdwatching in Korba lagoon",
+        "Hiking in Bouhedma National Park"
+      ],
+      "high": [
+        "Private yacht to Galite islands",
+        "Helicopter tour over Chott el Jerid"
+      ]
+    }
+  }
+}

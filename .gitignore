@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+venv/
+.env
+results/
+fine_tuned_flan_t5/
